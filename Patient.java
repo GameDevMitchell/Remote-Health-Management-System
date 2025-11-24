@@ -4,6 +4,7 @@ public class Patient {
     int age;
     String medicalCondition;
 
+    // the constructor
     public Patient(String patientID, String name, int age, String medicalCondition) {
         this.patientID = patientID;
         this.name = name;
@@ -11,10 +12,12 @@ public class Patient {
         this.medicalCondition = medicalCondition;
     }
 
+    // method to get patient info
     public String getPatientInfo() {
         return "Patient ID: " + patientID + ", Name: " + name + ", Age: " + age + ", Medical Condition: " + medicalCondition;
     }
 
+    // method to view health recommendations
     public void viewRecommendations() {
         // Placeholder for viewing health recommendations
         System.out.println("\nViewing health recommendations for " + name);
